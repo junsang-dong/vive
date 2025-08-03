@@ -1,0 +1,89 @@
+# Copyright (C) 2024 JAY-WP-TRVW-BTC
+# This file is distributed under the same license as the JAY-WP-TRVW-BTC package.
+msgid ""
+msgstr ""
+"Project-Id-Version: JAY-WP-TRVW-BTC 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/jay-wp-trvw-btc\n"
+"POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#: jay-wp-trvw-btc.php:150
+msgid "JAY-WP-TRVW-BTC 설정"
+msgstr ""
+
+#: jay-wp-trvw-btc.php:151
+msgid "TradingView BTC"
+msgstr ""
+
+#: jay-wp-trvw-btc.php:163
+msgid "일반 설정"
+msgstr ""
+
+#: jay-wp-trvw-btc.php:170
+msgid "기본 심볼"
+msgstr ""
+
+#: jay-wp-trvw-btc.php:177
+msgid "기본 테마"
+msgstr ""
+
+#: jay-wp-trvw-btc.php:188
+msgid "숏코드 사용법"
+msgstr ""
+
+#: jay-wp-trvw-btc.php:189
+msgid "다음 숏코드를 사용하여 TradingView 비트코인 차트를 포스트에 삽입할 수 있습니다:"
+msgstr ""
+
+#: jay-wp-trvw-btc.php:192
+msgid "사용 가능한 속성:"
+msgstr ""
+
+#: jay-wp-trvw-btc.php:193
+msgid "차트 너비"
+msgstr ""
+
+#: jay-wp-trvw-btc.php:194
+msgid "차트 높이"
+msgstr ""
+
+#: jay-wp-trvw-btc.php:195
+msgid "거래 심볼"
+msgstr ""
+
+#: jay-wp-trvw-btc.php:196
+msgid "시간 간격"
+msgstr ""
+
+#: jay-wp-trvw-btc.php:197
+msgid "테마"
+msgstr ""
+
+#: jay-wp-trvw-btc.php:198
+msgid "언어"
+msgstr ""
+
+#: jay-wp-trvw-btc.php:201
+msgid "예시:"
+msgstr ""
+
+#: jay-wp-trvw-btc.php:208
+msgid "TradingView 위젯의 기본 설정을 구성하세요."
+msgstr ""
+
+#: jay-wp-trvw-btc.php:216
+msgid "기본 거래 심볼을 설정하세요. (예: BINANCE:BTCUSDT)"
+msgstr ""
+
+#: jay-wp-trvw-btc.php:227
+msgid "기본 테마를 선택하세요."
+msgstr ""
+
+#: assets/js/tradingview-widget.js:110
+msgid "TradingView 차트를 로드할 수 없습니다. 네트워크 연결을 확인해주세요."
+msgstr ""
